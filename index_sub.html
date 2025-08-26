@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>달도담서브</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/sub.css">
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/index.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <a href="index.html">
+                <img src="img/Character.png" alt="달도담 캐릭터">
+                <h1 class="own">달도담</h1>
+            </a>
+        </div>
+        <img src="img/menu.png" alt="메뉴버튼" class="menubtn">
+        <div class="searchbox">
+            <input type="text" placeholder="다시 찾아보기" class="own">
+            <button type="submit">검색</button>
+        </div>
+        <div class="circle"></div>
+        <div class="hiddenmenu">
+            <img src="img/x.png" alt="메뉴닫기버튼" class="xbtn">
+            <nav>
+                <ul>
+                    <li class="on"><a href="#">숙소찾기</a>
+                        <ul class="on">
+                            <li>
+                                <div class="searchbox">
+                                    <input type="text" placeholder="검색어를 입력하세요." class="own">
+                                    <button type="submit">검색</button>
+                                </div>
+                            </li>
+                        </ul>
+                    </li>
+                    <li><a href="#">커뮤니티</a>
+                        <ul>
+                            <li>
+                                도담지기 게시판
+                                <ul>
+                                    <li><a href="#">게하 홍보</a></li>
+                                    <li><a href="#">스텝 모집</a></li>
+                                </ul>
+                            </li>
+                            <li>달손 게시판
+                                <ul>
+                                    <li><a href="#">자유 게시판</a></li>
+                                    <li><a href="#">제주살이 정보·후기</a></li>
+                                    <li><a href="#">맛집·카페 추천</a></li>
+                                    <li><a href="#">달손 모집</a></li>
+                                    <li><a href="#">제주살이 Q&A</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                    <li><a href="#" class="now">지금제주는</a>
+                        <ul>
+                            <li>
+                            </li>
+                        </ul>
+                    </li>
+                    <li><a href="#">제휴렌터카</a>
+                        <ul>
+                            <li><a href="#">렌터카 예약</a></li>
+                            <li><a href="#">제휴 문의</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#" class="sv">서비스</a>
+                        <ul>
+                            <li><a href="#">기획전</a></li>
+                            <li><a href="#">이벤트</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+            <div class="swiper mainpage4">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <img src="img/poster2.png" />
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="img/poster1.png" />
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="img/poster3.png" />
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="img/poster4.png" />
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="img/poster7.png" />
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="img/poster6.png" />
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="img/poster5.png" />
+                    </div>
+                </div>
+            </div>
+            <div class="svbg"></div>
+            <div class="car_box">
+                <img src="img/shape1.png" alt="1">
+                <img src="img/shape2.png" alt="2">
+                <img src="img/shape3.png" alt="3">
+                <img src="img/shape44.png" alt="4">
+                <img src="img/shape5.png" alt="5">
+                <img src="img/shape6.png" alt="6">
+                <img src="img/shape7.png" alt="7">
+                <img src="img/shape8 .png" alt="8">
+            </div>
+        </div>
+    </header>
+    <section class="sub-header">
+        <p class="pop"></p>
+        <p class="off">일주일</p>
+        <p class="off">한달</p>
+        <p class="off">한달 이상</p>
+        <p class="off">전월세</p>
+    </section>
+    <section class="popup">
+        <div class="popup-box">
+            <div class="top">
+                <h1>필터</h1>
+                <img src="img/x.png" alt="닫기" class="xbtn2">
+            </div>
+            <div class="scroll">
+                <div class="sec">
+                    <h1>머무르는 기간</h1>
+                    <div class="flex">
+                        <p class="btn">일주일</p>
+                        <p class="btn">한달</p>
+                        <p class="btn">한달 이상</p>
+                        <p class="btn">전월세 함께 보기</p>
+                    </div>
+                </div>
+                <div class="sec">
+                    <h1>머무르는 비용</h1>
+                    <div class="flex btn left">
+                        <p class="left">일주일에</p>
+                        <p class="right">한달에</p>
+                    </div>
+                    <img src="imgsb/Group 255.png" alt="">
+                    <span>0원 ~ 1,000,000원</span>
+                </div>
+                <div class="sec">
+                    <h1>숙소 유형</h1>
+                    <div class="flex space">
+                        <p class="btn">게스트 하우스</p>
+                        <p class="btn">펜션</p>
+                        <p class="btn">호텔·리조트</p>
+                        <p class="btn">아파트·빌라</p>
+                    </div>
+                </div>
+                <div class="sec">
+                    <h1>숙소 키워드</h1>
+                    <div class="flex space">
+                        <p class="btn">정기적 파티</p>
+                        <p class="btn">파티룸</p>
+                        <p class="btn">반려동물 동반</p>
+                        <p class="btn">정원</p>
+                    </div>
+                    <div class="flex space">
+                        <p class="btn">오션뷰</p>
+                        <p class="btn">해수욕장 인접</p>
+                        <p class="btn">PC 구비</p>
+                        <p class="btn">OTT 구비</p>
+                    </div>
+                    <div class="flex space">
+                        <p class="btn">수영장</p>
+                        <p class="btn">욕조</p>
+                        <p class="btn">식사 제공</p>
+                        <p class="btn">바베큐</p>
+                        <p class="btn">금연</p>
+                    </div>
+                    <div class="flex space">
+                        <p class="btn">1인실</p>
+                        <p class="btn">다인실</p>
+                        <p class="btn">공항 픽업 및 셔틀</p>
+                        <p class="btn">주차 가능</p>
+                    </div>
+                </div>
+            </div>
+            <div class="bottom">
+                <div class="resetbtn">
+                    <img src="img/reset.png" alt="초기화아이콘">
+                    <h1>초기화</h1>
+                </div>
+                <div class="submitbtn">
+                    <h1>숙소 41개 보기</h1>
+                </div>
+            </div>
+        </div>
+    </section>
+    <main>
+        <div class="icon_box">
+            <img src="imgsb/icon1.png" alt="">
+            <img src="imgsb/icon2.png" alt="">
+            <img src="imgsb/icon3.png" alt="">
+            <img src="imgsb/icon4.png" alt="">
+            <img src="imgsb/icon5.png" alt="">
+            <img src="imgsb/icon6.png" alt="">
+        </div>
+        <div class="grid-container">
+            <div class="grid-item span2 a">
+                <!-- <img src="imgsb/im1.png" alt=""> -->
+            </div>
+            <div class="grid-item text">
+                <h3 class="title">제주 관덕스테이</h3>
+                <p>제주시 일도 1등</p>
+                <p>★ 4.6(256)</p>
+                <p>#파이 #풀장 #반려동물</p>
+                <p class="point">서귀포 해수욕장까지 걸어서 10분!
+                    <br>오션뷰 게스트 하우스에서
+                    <br> 꿈같은 한 달을 보내보세요!
+                </p>
+                <h3 class="price">
+                    440,000원 <span>한달</span>
+                </h3>
+            </div>
+            <div class="grid-item image-item">
+                <img src="imgsb/im4.png" alt="">
+            </div>
+            <div class="grid-item image-item">
+                <img src="imgsb/im5.png" alt="">
+            </div>
+            <div class="grid-item image-item">
+                <img src="imgsb/im6.png" alt="">
+            </div>
+            <div class="grid-item"></div>
+            <div class="grid-item image-item">
+                <img src="imgsb/im8.png" alt="">
+            </div>
+            <div class="grid-item image-item">
+                <img src="imgsb/im9.png" alt="">
+            </div>
+
+            <div class="grid-item span2 b">
+                <!-- <img src="imgsb/im10.png" alt=""> -->
+            </div>
+            <div class="grid-item text">
+                <h3 class="title">여유 게스트하우스</h3>
+                <p>애월</p>
+                <p>★ 4.9(620)</p>
+                <p>#불멍 #포틀럭파티</p>
+                <p class="point">포틀럭 파티와 불멍으로
+                    <br>여유로운 하루를 마무리해요.
+                    <br>편안한 분위기 속,
+                    <br> 추억을 나누는 특별한 공간
+                </p>
+                <h3 class="price">
+                    520,000원 <span>한달</span>
+                </h3>
+            </div>
+            <div class="grid-item"></div>
+            <div class="grid-item image-item">
+                <img src="imgsb/im14.png" alt="">
+            </div>
+            <div class="grid-item image-item" data-aos="fade-up">
+                <img src="imgsb/im15.png" alt="">
+            </div>
+            <div class="grid-item image-item" data-aos="fade-up">
+                <img src="imgsb/im16.png" alt="">
+            </div>
+
+            <div class="grid-item text ar" data-aos="fade-up">
+                <h3 class="title">Drift House</h3>
+                <p>대정읍</p>
+                <p>★ 5 (1532)</p>
+                <p>#수영장 #고급진</p>
+                <p class="point">일상의 소음에서 벗어나,
+                    <br>물 위를 떠다니는 듯한 휴식. <br>감각적인 인테리어와
+                    <br>
+                </p>
+                <h3 class="price">440,000원 <span>한달</span></h3>
+            </div>
+
+            <div class="grid-item span2 c" data-aos="fade-up">
+                <!-- <img src="imgsb/im19.png" alt=""> -->
+            </div>
+            <div class="grid-item image-item" data-aos="fade-up">
+                <img src="imgsb/im21.png" alt="">
+            </div>
+            <div class="grid-item"></div>
+            <div class="grid-item image-item" data-aos="fade-up">
+                <img src="imgsb/im22.png" alt="">
+            </div>
+
+            <div class="grid-item span2 d" data-aos="fade-up">
+                <!-- <img src="imgsb/im23.png" alt=""> -->
+            </div>
+            <div class="grid-item text" data-aos="fade-up">
+                <h3 class="title">스테이 어라운드</h3>
+                <p>제주공항 차량 10분 거리</p>
+                <p>★ 5 (847)</p>
+                <p>#제주시 #제주공항10분</p>
+                <p class="point">제주공항에서 단 10분
+                    <br>여행의 시작과 끝을 편안하게.
+                </p>
+                <h3 class="price">440,000원 <span>한달</span></h3>
+            </div>
+            <div class="grid-item"></div>
+            <div class="grid-item image-item" data-aos="fade-up">
+                <img src="imgsb/im27.png" alt="">
+            </div>
+            <div class="grid-item image-item" data-aos="fade-up">
+                <img src="imgsb/im28.png" alt="">
+            </div>
+            <div class="grid-item"></div>
+            <div class="grid-item image-item" data-aos="fade-up">
+                <img src="imgsb/im30.png" alt="">
+            </div>
+            <div class="grid-item image-item" data-aos="fade-up">
+                <img src="imgsb/in31.png" alt="">
+            </div>
+
+            <div class="grid-item span2 f" data-aos="fade-up">
+                <!-- <img src="imgsb/im32.png" alt=""> -->
+            </div>
+            <div class="grid-item text" data-aos="fade-up">
+                <h3 class="title">제제</h3>
+                <p>바다가 보이는 숙소</p>
+                <p>★ 4.92 (496)</p>
+                <p>#오션뷰 #단체룸 #소소한파티</p>
+                <p class="point">창밖으로 펼쳐지는 푸른 바다,
+                    <br>소중한 사람들과의 소소한 파티!
+                </p>
+                <h3 class="price">440,000원 <span>한달</span></h3>
+            </div>
+            <div class="grid-item image-item" data-aos="fade-up">
+                <img src="imgsb/im35.png" alt="">
+            </div>
+
+            <div class="grid-item span2 g" data-aos="fade-up">
+                <!-- <img src="imgsb/im36.png" alt=""> -->
+            </div>
+            <div class="grid-item text" data-aos="fade-up">
+                <h3 class="title">이끌림</h3>
+                <p>차분한 느좋 분위기의 숙소</p>
+                <p>★ 4.89(821)</p>
+                <p>#감성 #파티</p>
+                <p class="point">차분한 무드 속,
+                    <br>자연스레 마음이 머무는 공간.
+                </p>
+                <h3 class="price">440,000원 <span>한달</span></h3>
+            </div>
+            <div class="grid-item image-item" data-aos="fade-up">
+                <img src="imgsb/im39.png" alt="">
+            </div>
+            <div class="grid-item image-item" data-aos="fade-up">
+                <img src="imgsb/im40.png" alt="">
+            </div>
+            <div class="grid-item image-item" data-aos="fade-up">
+                <img src="imgsb/im41.png" alt="">
+            </div>
+            <div class="grid-item"></div>
+        </div>
+    </main>
+    <div class="number">
+        <div class="arrow-left"></div>
+        <button class="active">1</button>
+        <button>2</button>
+        <button>3</button>
+        <button>4</button>
+        <button>5</button>
+        <div class="arrow-right"></div>
+    </div>
+    <div class="go_top">
+        <a href="#">
+            <img src="img/gotop.png" alt="">
+        </a>
+    </div>
+    <footer>
+        <p>
+            (주)달도담 | 대표이사 : 이민영, 신연정 | 사업자 등록번호 : 2025-0619-4 | 통신판매업신고 : 2025-그린-0619 | 메일 : DDD@universe.com <br>
+            관광사업자
+            등록번호 : 제2025-000619호 | 주소 : 대구 중구 중앙대로 394 제일빌딩 5F | 호스팅 서비스 제공자 : (주)달도담 <br>
+            고객센터 : 2025-0619 (오전 9시 - 익일 새벽 3시)
+        </p>
+        <div class="footerfx">
+            <a href="#">회사소개</a>
+            <a href="#">광고제휴문의</a>
+            <a href="#">개인정보처리방침</a>
+            <a href="#">청소년보호정책</a>
+            <a href="#">서비스 이용약관</a>
+            <a href="#">위치 정보 이용약관</a>
+            <a href="#">사업자 정보확인</a>
+            <a href="#">전자금융거래 이용약관</a>
+            <a href="#">전자금융거래 이용자 유의사항</a>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init({
+            once: true,
+            duration: 800,
+            placement: "top-bottom",
+        });
+    </script>
+</body>
+
+</html>
